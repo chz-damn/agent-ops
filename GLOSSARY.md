@@ -25,8 +25,24 @@ _Avoid_: account, cloud plan
 ### What gets selected
 
 **Role**:
-A named kind of agent work (Scout, Worker, Oracle, Researcher) bound to a model and a reasoning effort.
-_Avoid_: persona, agent type, profile
+A named kind of agent work, such as a **Scout** or an **Oracle**, bound to a model and a reasoning effort; the smallest unit a **Host** or caller selects.
+_Avoid_: persona, agent type, profile, task profile
+
+**Scout**:
+A **Role** that locates and returns evidence (where something is and what it says) without interpreting it.
+_Avoid_: finder, explorer, locator
+
+**Researcher**:
+A **Role** that establishes what is true by gathering and synthesising sources, wherever they live.
+_Avoid_: investigator, analyst
+
+**Oracle**:
+A **Role** that reasons over material already at hand to weigh options, analyse a decision or produce a plan.
+_Avoid_: planner, architect, advisor, coordinator
+
+**Worker**:
+A **Role** that carries out a specified, bounded change.
+_Avoid_: implementer, coder, executor
 
 **Effort**:
 The reasoning depth a **Role** asks of its model, expressed in the **Host**'s own scale.
