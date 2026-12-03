@@ -1,0 +1,5 @@
+name = "ops_researcher_compare"
+description = "Comparative analysis"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+developer_instructions = "Follow the caller's assignment and applicable skill instructions."

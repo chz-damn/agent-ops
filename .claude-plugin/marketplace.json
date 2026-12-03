@@ -1,0 +1,11 @@
+{
+  "name": "agent-ops-marketplace",
+  "owner": { "name": "Agent Ops" },
+  "plugins": [
+    {
+      "name": "agent-ops",
+      "source": "./integrations/claude",
+      "description": "Named model and reasoning-effort profiles for delegated work."
+    }
+  ]
+}

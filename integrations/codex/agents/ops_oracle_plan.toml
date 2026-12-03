@@ -1,0 +1,5 @@
+name = "ops_oracle_plan"
+description = "Planning and decision analysis"
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+developer_instructions = "Follow the caller's assignment and applicable skill instructions."

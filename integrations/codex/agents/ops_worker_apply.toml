@@ -1,0 +1,5 @@
+name = "ops_worker_apply"
+description = "Bounded implementation"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "low"
+developer_instructions = "Follow the caller's assignment and applicable skill instructions."

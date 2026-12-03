@@ -1,0 +1,30 @@
+{
+  "minimalSubagents": {
+    "modelRoles": {
+      "oracle-plan": {
+        "model": "openai/gpt-6.2-astra:high",
+        "hint": "Planning and decision analysis"
+      },
+      "oracle-coordinate": {
+        "model": "openai/gpt-6.2-sol:medium",
+        "hint": "Coordination"
+      },
+      "scout-locate": {
+        "model": "openai/gpt-6.2-sol:low",
+        "hint": "Source lookup and evidence retrieval"
+      },
+      "worker-apply": {
+        "model": "openai/gpt-6.2-sol:low",
+        "hint": "Bounded implementation"
+      },
+      "researcher-investigate": {
+        "model": "openai/gpt-6.2-astra:high",
+        "hint": "Research and synthesis"
+      },
+      "researcher-compare": {
+        "model": "openai/gpt-6.2-sol:high",
+        "hint": "Comparative analysis"
+      }
+    }
+  }
+}

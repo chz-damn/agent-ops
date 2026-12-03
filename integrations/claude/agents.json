@@ -1,0 +1,38 @@
+{
+  "oracle-plan": {
+    "description": "Planning and decision analysis",
+    "model": "opus",
+    "effort": "high",
+    "prompt": ""
+  },
+  "oracle-coordinate": {
+    "description": "Coordination",
+    "model": "sonnet",
+    "effort": "medium",
+    "prompt": ""
+  },
+  "scout-locate": {
+    "description": "Source lookup and evidence retrieval",
+    "model": "sonnet",
+    "effort": "low",
+    "prompt": ""
+  },
+  "worker-apply": {
+    "description": "Bounded implementation",
+    "model": "sonnet",
+    "effort": "low",
+    "prompt": ""
+  },
+  "researcher-investigate": {
+    "description": "Research and synthesis",
+    "model": "opus",
+    "effort": "high",
+    "prompt": ""
+  },
+  "researcher-compare": {
+    "description": "Comparative analysis",
+    "model": "sonnet",
+    "effort": "high",
+    "prompt": ""
+  }
+}

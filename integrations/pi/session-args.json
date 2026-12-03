@@ -1,0 +1,38 @@
+{
+  "oracle-plan": [
+    "--model",
+    "openai/gpt-6.2-astra",
+    "--thinking",
+    "high"
+  ],
+  "oracle-coordinate": [
+    "--model",
+    "openai/gpt-6.2-sol",
+    "--thinking",
+    "medium"
+  ],
+  "scout-locate": [
+    "--model",
+    "openai/gpt-6.2-sol",
+    "--thinking",
+    "low"
+  ],
+  "worker-apply": [
+    "--model",
+    "openai/gpt-6.2-sol",
+    "--thinking",
+    "low"
+  ],
+  "researcher-investigate": [
+    "--model",
+    "openai/gpt-6.2-astra",
+    "--thinking",
+    "high"
+  ],
+  "researcher-compare": [
+    "--model",
+    "openai/gpt-6.2-sol",
+    "--thinking",
+    "high"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "oracle-plan": [
+    "--model",
+    "opus",
+    "--effort",
+    "high"
+  ],
+  "oracle-coordinate": [
+    "--model",
+    "sonnet",
+    "--effort",
+    "medium"
+  ],
+  "scout-locate": [
+    "--model",
+    "sonnet",
+    "--effort",
+    "low"
+  ],
+  "worker-apply": [
+    "--model",
+    "sonnet",
+    "--effort",
+    "low"
+  ],
+  "researcher-investigate": [
+    "--model",
+    "opus",
+    "--effort",
+    "high"
+  ],
+  "researcher-compare": [
+    "--model",
+    "sonnet",
+    "--effort",
+    "high"
+  ]
+}

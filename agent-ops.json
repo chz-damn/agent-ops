@@ -1,0 +1,38 @@
+{
+  "models": {
+    "deep": { "codex": "gpt-6.2-astra", "claude": "opus", "pi": "openai/gpt-6.2-astra" },
+    "general": { "codex": "gpt-6.2-sol", "claude": "sonnet", "pi": "openai/gpt-6.2-sol" }
+  },
+  "roles": {
+    "oracle": {
+      "models": ["deep", "general"],
+      "efforts": ["low", "medium", "high", "xhigh"],
+      "tasks": {
+        "plan": { "model": "deep", "effort": "high", "label": "Planning and decision analysis" },
+        "coordinate": { "model": "general", "effort": "medium", "label": "Coordination" }
+      }
+    },
+    "scout": {
+      "models": ["general"],
+      "efforts": ["low", "medium", "high", "xhigh"],
+      "tasks": {
+        "locate": { "model": "general", "effort": "low", "label": "Source lookup and evidence retrieval" }
+      }
+    },
+    "worker": {
+      "models": ["general"],
+      "efforts": ["low"],
+      "tasks": {
+        "apply": { "model": "general", "effort": "low", "label": "Bounded implementation" }
+      }
+    },
+    "researcher": {
+      "models": ["deep", "general"],
+      "efforts": ["low", "medium", "high", "xhigh"],
+      "tasks": {
+        "investigate": { "model": "deep", "effort": "high", "label": "Research and synthesis" },
+        "compare": { "model": "general", "effort": "high", "label": "Comparative analysis" }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "oracle-plan": [
+    "--model",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=high"
+  ],
+  "oracle-coordinate": [
+    "--model",
+    "gpt-6.2-sol",
+    "-c",
+    "model_reasoning_effort=medium"
+  ],
+  "scout-locate": [
+    "--model",
+    "gpt-6.2-sol",
+    "-c",
+    "model_reasoning_effort=low"
+  ],
+  "worker-apply": [
+    "--model",
+    "gpt-6.2-sol",
+    "-c",
+    "model_reasoning_effort=low"
+  ],
+  "researcher-investigate": [
+    "--model",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=high"
+  ],
+  "researcher-compare": [
+    "--model",
+    "gpt-6.2-sol",
+    "-c",
+    "model_reasoning_effort=high"
+  ]
+}
