@@ -25,7 +25,7 @@ _Avoid_: account, cloud plan
 ### What gets selected
 
 **Role**:
-A named kind of agent work, such as a **Scout** or an **Oracle**, bound to a model and a reasoning effort; the smallest unit a **Host** or caller selects.
+A named kind of agent work, such as a **Scout** or an **Oracle**, bound to one **Model** in each **Model family** and an **Effort**; the smallest unit a **Host** or caller selects.
 _Avoid_: persona, agent type, profile, task profile
 
 **Scout**:
@@ -44,8 +44,16 @@ _Avoid_: planner, architect, advisor, coordinator
 A **Role** that carries out a specified, bounded change.
 _Avoid_: implementer, coder, executor
 
+**Model**:
+A specific model version, named in agent-ops's own **Provider**-neutral spelling such as opus-5.5 or sol-6.2, that a **Provider** serves under one or more model IDs.
+_Avoid_: tier, model class, alias
+
+**Model family**:
+The **Models** of one maker, Claude or GPT; a **Role** names one **Model** in each.
+_Avoid_: vendor, maker, lab
+
 **Effort**:
-The reasoning depth a **Role** asks of its model, expressed in the **Host**'s own scale.
+The reasoning depth a **Role** asks of its **Model**, on one scale shared by every **Host**.
 _Avoid_: thinking level, reasoning budget
 
 **Selection hint**:
